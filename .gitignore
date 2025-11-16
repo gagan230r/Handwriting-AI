@@ -1,0 +1,10 @@
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+
+backend-java/target/
+backend-java/.idea/
+backend-java/.classpath
+backend-java/.project
+
+.vscode/
